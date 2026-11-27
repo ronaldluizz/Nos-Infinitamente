@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Nós, em infinitos capítulos</title
+  ><style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #21141d;
+      color: #ffe9ef;
+      font:
+        18px Georgia,
+        serif;
+      text-align: center;
+      line-height: 1.6;
+    }
+    section {
+      padding: 65px 20px;
+      border-bottom: 1px solid #ffffff18;
+    }
+    h1 {
+      font-size: clamp(42px, 9vw, 78px);
+      line-height: 1.1;
+      font-weight: 400;
+    }
+    h2 {
+      font-size: 32px;
+      font-weight: 400;
+    }
+    p {
+      max-width: 560px;
+      margin: 18px auto;
+    }
+    small {
+      color: #dca6bc;
+      letter-spacing: 2px;
+    }
+    button {
+      font: inherit;
+      background: #422838;
+      color: inherit;
+      border: 1px solid #bb819c;
+      border-radius: 20px;
+      padding: 12px 20px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #75425c;
+    }
+    .hero {
+      min-height: 95vh;
+      display: grid;
+      place-content: center;
+      background: radial-gradient(ellipse, #62374e, #21141d 70%);
+      position: relative;
+      overflow: hidden;
+    }
+    .heart {
+      font-size: 65px;
+      color: #e6a2bf;
+    }
+    .counter,
+    .letters {
+      display: grid;
+      gap: 10px;
+      max-width: 560px;
+      margin: 25px auto;
+    }
+    .counter {
+      grid-template-columns: repeat(4, 1fr);
+    }
+    .letters {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .unit,
+    .item {
+      background: #38232f;
+      border-radius: 12px;
+      padding: 15px;
+    }
+    .unit b {
+      display: block;
+      font-size: clamp(22px, 6vw, 40px);
+    }
+    .unit small {
+      font-size: 10px;
+      letter-spacing: 0;
+    }
+    .item {
+      max-width: 520px;
+      margin: 12px auto;
+      text-align: left;
+    }
+    .paper {
+      background: #fff4e9;
+      color: #663a4b;
+      max-width: 550px;
+      margin: 25px auto;
+      padding: 25px;
+      border-radius: 8px;
+      animation: open 0.5s ease;
+    }
+    .paper button {
+      color: white;
+    }
+    .envelope {
+      border-radius: 12px;
+      min-height: 130px;
+    }
+    .envelope span {
+      display: block;
+      font-size: 48px;
+      color: #edc9d8;
+    }
+    .petal {
+      position: absolute;
+      top: -30px;
+      background: #e8a4c0;
+      width: 12px;
+      height: 20px;
+      border-radius: 80% 15%;
+      opacity: 0.4;
+      pointer-events: none;
+      animation: fall 12s linear infinite;
+    }
+    @keyframes fall {
+      to {
+        transform: translate(70px, 110vh) rotate(450deg);
+      }
+    }
+    @keyframes open {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+    [hidden] {
+      display: none !important;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    input {
+      accent-color: #cf769a;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+  <body>
+    <section class="hero" id="hero">
+      <small>PARA JULLIA, COM AMOR</small>
+      <div class="heart">♡</div>
+      <h1>Nós, em infinitos<br />capítulos.</h1>
+      <p>
+        De todas as histórias que eu poderia viver, a minha favorita é aquela
+        que estou vivendo contigo.
+      </p>
+      <button onclick="document.getElementById('tempo').scrollIntoView()">
+        Começar nossa história ♡
+      </button>
+    </section>
+    <section id="tempo">
+      <small>DESDE O NOSSO SIM</small>
+      <h2>O tempo ao teu lado</h2>
+      <div class="counter" id="counter"></div>
+      <p id="months"></p>
+      <p id="next"></p>
+    </section>
+    <section>
+      <small>AS PÁGINAS DA NOSSA HISTÓRIA</small>
+      <h2>Como tudo começou</h2>
+      <div class="item">
+        <small>02.11.2026</small>
+        <h3>Capítulo I — Nosso primeiro encontro</h3>
+        As conversas, as risadas, os lírios rosa e aquela vontade de ficar mais
+        um pouquinho contigo. Saber que tu guardou aquelas flores tornou tudo
+        ainda mais especial.
+      </div>
+      <div class="item">
+        <small>14.11.2026</small>
+        <h3>Capítulo II — O nosso sim</h3>
+        Uma praia, um pôr do sol, uma carta escrita à mão e uma trilha sonora de
+        casamento que apareceu por coincidência.
+      </div>
+      <div class="item">
+        <h3>Capítulo III — Três palavras</h3>
+        Ouvir teu primeiro “te amo” foi uma das melhores surpresas que eu
+        poderia receber.
+      </div>
+      <div class="item">
+        <small>14.12.2026</small>
+        <h3>Capítulo IV — Nosso primeiro mês</h3>
+        O primeiro de muitos capítulos que quero escrever contigo.
+      </div>
+    </section>
+    <section>
+      <small>UM PEDACINHO DE MIM PARA TI</small>
+      <h2>Abra quando...</h2>
+      <p>Mesmo quando eu não estiver por perto, minhas palavras estarão.</p>
+      <div class="letters" id="letters"></div>
+      <div class="paper" id="paper" hidden>
+        <h2 id="lt"></h2>
+        <p id="lm"></p>
+        <p>Com amor, sempre. ♡</p>
+        <button onclick="document.getElementById('paper').hidden = true">
+          Guardar carta
+        </button>
+      </div>
+    </section>
+    <section>
+      <h2>30 motivos pelos quais eu te amo</h2>
+      <div class="heart">♡</div>
+      <small id="rn"></small>
+      <p id="reason">Existem tantas coisas em ti que me fazem feliz...</p>
+      <button id="reveal">Descobrir um motivo ♡</button>
+    </section>
+    <section>
+      <small>ACHIEVEMENTS UNLOCKED</small>
+      <h2>Nossas conquistas</h2>
+      <div class="item">🌷 Nosso primeiro encontro</div>
+      <div class="item">💋 Primeiro beijo</div>
+      <div class="item">🌅 Missão: nosso sim</div>
+      <div class="item">💌 O primeiro te amo</div>
+      <div class="item" id="achievement">🔒 Primeiro mês — em breve</div>
+      <div class="item">🔒 Próximos capítulos</div>
+    </section>
+    <section>
+      <h2>Ainda temos muito para viver</h2>
+      <div id="plans"></div>
+      <p id="progress"></p>
+    </section>
+    <section>
+      <h2>Uma última cartinha</h2>
+      <div class="heart">✉</div>
+      <button id="finalOpen">Abrir minha declaração</button>
+      <div class="paper" id="finalPaper" hidden>
+        <h2>Meu amor,</h2>
+        <p>
+          É engraçado pensar que, há algum tempo, eu procurava qualquer desculpa para conversar contigo, 
+          e hoje tenho a felicidade de poder te chamar de minha namorada.
+        </p>
+        <p>
+          Se alguém me perguntasse qual foi a melhor parte desses últimos meses, eu não saberia escolher um único momento. 
+          Talvez tenha sido nosso primeiro encontro, nosso primeiro beijo, aquele pôr do sol ou a primeira vez que ouvi teu “eu te amo”.
+        </p>
+        <p>
+          Mas também pode ter sido uma daquelas conversas aleatórias, 
+          das nossas brincadeiras ou das vezes em que fiquei te admirando enquanto tu falava sobre alguma coisa que gosta.
+        </p>
+        <p>
+          Porque, contigo, até os momentos mais simples se tornam especiais.
+        </p>
+        <p>
+            Quero conhecer cada vez mais sobre ti, descobrir novas maneiras de te fazer sorrir, 
+            cuidar de ti e continuar conquistando teu coração, mesmo já tendo a felicidade de tê-lo conquistado.
+        </p>
+        <p>
+            Ainda temos muitos lugares para conhecer, fotografias para tirar, histórias para contar e momentos para viver.
+        </p>
+        <p>
+            E, por mais que eu goste de lembrar de como tudo começou, o que mais me encanta é pensar em tudo que ainda podemos ser.
+        </p>
+        <p>
+            Feliz nosso primeiro mês, meu bem.
+        </p>
+        <p>
+            Que esse seja apenas o primeiro capítulo de uma história que nunca vamos cansar de escrever.
+        </p>
+        <p>Eu te amo, Jullia. ❤️</p>
+      </div>
+    </section>
+    <section>
+      <div class="heart">∞</div>
+      <h2>Nossa história continua...</h2>
+      <p>
+        Ainda não temos muitas fotografias juntos, mas temos inúmeras lembranças
+        que eu jamais gostaria de esquecer.
+      </p>
+      <p>Que venham os próximos capítulos, meu amor.</p>
+      <button id="secret" aria-label="Mensagem secreta">♡</button>
+      <p id="secretText" hidden>
+        Achou meu coração escondido? Pois é, ele já era teu faz tempo. ❤️
+      </p>
+    </section>
+    <script>
+      const $ = (id) => document.getElementById(id);
+      const start = new Date("2026-11-14T00:00:00-03:00");
+      function tick() {
+        const now = new Date(),
+          s = Math.max(0, Math.floor((now - start) / 1000));
+        $("counter").innerHTML = [
+          ["DIAS", Math.floor(s / 86400)],
+          ["HORAS", Math.floor(s / 3600) % 24],
+          ["MINUTOS", Math.floor(s / 60) % 60],
+          ["SEGUNDOS", s % 60],
+        ]
+          .map(
+            ([l, v]) =>
+              `<div class="unit"><b>${String(v).padStart(2, "0")}</b><small>${l}</small></div>`,
+          )
+          .join("");
+        const local = new Date(now - 10800000),
+          m = Math.max(
+            0,
+            (local.getUTCFullYear() - 2026) * 12 +
+              local.getUTCMonth() -
+              10 -
+              (local.getUTCDate() < 14 ? 1 : 0),
+          );
+        $("months").textContent =
+          m +
+          " " +
+          (m === 1 ? "mês completo" : "meses completos") +
+          " de nós ♡";
+        $("next").textContent =
+          "Próxima comemoração em " +
+          Math.max(
+            0,
+            Math.ceil(
+              (new Date(Date.UTC(2026, 11 + m, 14, 3)) - now) / 86400000,
+            ),
+          ) +
+          " dias";
+        if (m >= 1)
+          $("achievement").textContent = "🏆 Primeiro mês desbloqueado!";
+      }
+      tick();
+      setInterval(tick, 1000);
+      const letters = [
+        [
+          "Sentir saudade de mim",
+          "Se eu pudesse, estaria aí agora te abraçando e pedindo só mais cinco minutinhos contigo.",
+        ],
+        [
+          "Tiver um dia difícil",
+          "Meu amor, quero te ouvir e estar presente também nos dias difíceis.",
+        ],
+        [
+          "Não conseguir dormir",
+          "Fecha os olhos e imagina meu abraço. Espero que tu consiga descansar sabendo que estou pensando em ti.",
+        ],
+        [
+          "Precisar sorrir",
+          "Sabia que tu é responsável por boa parte dos meus sorrisos aleatórios durante o dia? Inclusive, já devo ter parecido maluco algumas vezes por ficar sorrindo sozinho pensando em ti. UOU",
+        ],
+        [
+          "Quiser lembrar do nosso começo",
+          "Se pudesse voltar ao dia 02 de novembro, viveria nosso primeiro encontro novamente.",
+        ],
+        [
+          "Quiser lembrar o quanto te amo",
+          "Entre tantas coisas bonitas que aconteceram na minha vida, conhecer tu é uma das minhas favoritas.",
+        ],
+        [
+          "Estiver pensando no nosso futuro",
+          "Não sei exatamente como serão os próximos capítulos, mas quero escrevê-los contigo.",
+        ],
+        [
+            "Quiser saber se eu ainda escolheria você",
+            "Em todos os universos, em todas as vidas e em todas as possibilidades, espero que nossos caminhos se encontrem.", 
+            "E, se me fosse dada a oportunidade de escolher novamente, ainda escolheria aquele dia, aquele encontro, aquele pôr do sol e, principalmente, você.",
+        ],
+      ];
+      letters.forEach(([t, m]) => {
+        let b = document.createElement("button");
+        b.className = "envelope";
+        b.innerHTML = "<span>✉</span>";
+        b.append(t);
+        b.onclick = () => {
+          $("lt").textContent = t;
+          $("lm").textContent = m;
+          $("paper").hidden = false;
+          $("paper").scrollIntoView({ block: "nearest" });
+        };
+        $("letters").append(b);
+      });
+      const reasons = [
+        "Teu sorriso",
+        "Teu jeitinho de falar comigo",
+        "Nossas conversas",
+        "A forma como tu me faz rir",
+        "Teus abraços",
+        "Teus beijinhos",
+        "Teu carinho",
+        "O brilho nos teus olhos",
+        "Teu amor por Resident Evil",
+        "A maneira como tu me surpreende",
+        "Teu jeito de demonstrar carinho",
+        "Tua companhia",
+        "Nossa confiança",
+        "Teu senso de humor",
+        "Teu respeito",
+        "O carinho com que guardou os lírios",
+        "Nossas brincadeiras",
+        "A felicidade de te ver",
+        "A saudade depois das despedidas",
+        "O jeito que tu me chama de amor",
+        "Tua personalidade",
+        "Poder ser eu mesmo contigo",
+        "Tuas histórias",
+        "Nossos pequenos momentos",
+        "A vontade de te conhecer mais",
+        "Teu cuidado comigo",
+        "Nosso pôr do sol",
+        "Compartilhar meus dias contigo",
+        "Nossa história",
+        "Porque é contigo que quero viver os próximos capítulos",
+      ];
+      let r = -1;
+      $("reveal").onclick = () => {
+        r = (r + 1) % 30;
+        $("rn").textContent = `MOTIVO ${r + 1} DE 30`;
+        $("reason").textContent = reasons[r];
+      };
+      const plans = [
+        "Nosso primeiro Réveillon juntos",
+        "Uma viagem a dois",
+        "Uma noite de filmes e jogos",
+        "Nossa primeira foto juntos",
+        "Conhecer novos lugares",
+        "Nosso primeiro ano de namoro",
+      ];
+      let done = [];
+      try {
+        done = JSON.parse(localStorage.getItem("plans") || "[]");
+      } catch {}
+      function progress() {
+        $("progress").textContent =
+          done.length + " de " + plans.length + " memórias realizadas ♡";
+      }
+      plans.forEach((p, i) => {
+        let l = document.createElement("label");
+        l.className = "item";
+        l.style.display = "block";
+        let c = document.createElement("input");
+        c.type = "checkbox";
+        c.checked = done.includes(i);
+        l.append(c, " " + p);
+        c.onchange = () => {
+          done = c.checked ? [...done, i] : done.filter((x) => x !== i);
+          try {
+            localStorage.setItem("plans", JSON.stringify(done));
+          } catch {}
+          progress();
+        };
+        $("plans").append(l);
+      });
+      progress();
+      $("finalOpen").onclick = () =>
+        ($("finalPaper").hidden = !$("finalPaper").hidden);
+      $("secret").onclick = () =>
+        ($("secretText").hidden = !$("secretText").hidden);
+      for (let i = 0; i < 18; i++) {
+        let p = document.createElement("span");
+        p.className = "petal";
+        p.style.left = ((i * 37) % 100) + "%";
+        p.style.animationDelay = -i * 0.8 + "s";
+        $("hero").append(p);
+      }
+    </script>
+  </body>
+</html>
